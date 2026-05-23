@@ -1,0 +1,82 @@
+{
+    "animals": [
+        {
+            "id": 1,
+            "name": "Deshi Shahi Cow",
+            "breed": "Local Deshi",
+            "price": 120000,
+            "weight": 280,
+            "age": 3,
+            "location": "Bogura",
+            "color": "Brown",
+            "description": "Healthy deshi cow suitable for Qurbani. Well fed with natural খাবার.",
+            "image": "https://i.postimg.cc/example-cow1.jpg",
+            "category": "Large Animal"
+        },
+        {
+            "id": 2,
+            "name": "Royal White Cow",
+            "breed": "Sahiwal Cross",
+            "price": 145000,
+            "weight": 320,
+            "age": 4,
+            "location": "Dhaka",
+            "color": "White",
+            "description": "Strong and healthy white cow with proper vaccination.",
+            "image": "https://i.postimg.cc/example-cow2.jpg",
+            "category": "Large Animal"
+        },
+        {
+            "id": 3,
+            "name": "Golden Farm Cow",
+            "breed": "Friesian Cross",
+            "price": 175000,
+            "weight": 390,
+            "age": 5,
+            "location": "Rajshahi",
+            "color": "Black & White",
+            "description": "Large and healthy cow raised in a modern farm environment.",
+            "image": "https://i.postimg.cc/example-cow3.jpg",
+            "category": "Large Animal"
+        },
+        {
+            "id": 4,
+            "name": "Village Queen Cow",
+            "breed": "Local Hybrid",
+            "price": 130000,
+            "weight": 300,
+            "age": 3,
+            "location": "Khulna",
+            "color": "Light Brown",
+            "description": "Naturally raised village cow with balanced nutrition.",
+            "image": "https://i.postimg.cc/example-cow4.jpg",
+            "category": "Large Animal"
+        },
+        {
+            "id": 5,
+            "name": "Premium Red Cow",
+            "breed": "Red Chittagong",
+            "price": 160000,
+            "weight": 340,
+            "age": 4,
+            "location": "Chattogram",
+            "color": "Red",
+            "description": "Famous Red Chittagong breed with excellent health and size.",
+            "image": "https://i.postimg.cc/example-cow5.jpg",
+            "category": "Large Animal"
+        },
+        {
+            "id": 6,
+            "name": "Green Farm Cow",
+            "breed": "Holstein Friesian",
+            "price": 200000,
+            "weight": 450,
+            "age": 5,
+            "location": "Sylhet",
+            "color": "Black",
+            "description": "Heavy-weight dairy and Qurbani cow with premium care.",
+            "image": "https://i.postimg.cc/example-cow6.jpg",
+            "category": "Large Animal"
+        }
+    ]
+}
